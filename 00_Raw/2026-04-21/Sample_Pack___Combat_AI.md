@@ -1,5 +1,5 @@
 ---
-id: BP-2026-6331
+id: BP-2026-8526
 title: "Sample Pack / Combat AI"
 type: "Training Program (The Construct)"
 category: "10_Wiki/🚀 Skills/The_Construct"
